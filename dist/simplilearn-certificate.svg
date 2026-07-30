@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="100%" height="100%">
+  <defs>
+    <!-- Background Pinstripe Pattern -->
+    <pattern id="pinstripe" width="20" height="20" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="20" stroke="#f1f3f5" stroke-width="1.5" />
+    </pattern>
+
+    <!-- Corner Gradient Bars -->
+    <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16" />
+      <stop offset="100%" stop-color="#65a30d" />
+    </linearGradient>
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="grad-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Certificate Background -->
+  <rect width="1200" height="850" fill="#ffffff" />
+  <rect width="1200" height="850" fill="url(#pinstripe)" />
+  <rect width="1160" height="810" x="20" y="20" fill="none" stroke="#e9ecef" stroke-width="2" />
+
+  <!-- Corner Color Flourishes Left Bottom -->
+  <path d="M 0,550 L 50,850 L 0,850 Z" fill="#84cc16" />
+  <path d="M 0,630 L 100,850 L 0,850 Z" fill="#ef4444" opacity="0.9" />
+  <path d="M 0,720 L 160,850 L 0,850 Z" fill="#06b6d4" />
+  <path d="M 0,780 L 220,850 L 0,850 Z" fill="#eab308" />
+
+  <!-- Corner Color Flourishes Right Bottom -->
+  <path d="M 1200,550 L 1150,850 L 1200,850 Z" fill="#84cc16" />
+  <path d="M 1200,630 L 1100,850 L 1200,850 Z" fill="#ef4444" opacity="0.9" />
+  <path d="M 1200,720 L 1040,850 L 1200,850 Z" fill="#06b6d4" />
+  <path d="M 1200,780 L 980,850 L 1200,850 Z" fill="#eab308" />
+
+  <!-- LOGO TOP LEFT: Powered by Microsoft -->
+  <g transform="translate(80, 80)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#6c757d" font-weight="bold">Powered by</text>
+    <!-- Microsoft 4 Squares Logo -->
+    <g transform="translate(0, 15)">
+      <rect x="0" y="0" width="18" height="18" fill="#f25022" />
+      <rect x="22" y="0" width="18" height="18" fill="#7fba00" />
+      <rect x="0" y="22" width="18" height="18" fill="#00a4ef" />
+      <rect x="22" y="22" width="18" height="18" fill="#ffb900" />
+      <!-- Microsoft Wordmark -->
+      <text x="52" y="28" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="600" fill="#5e5e5e">Microsoft</text>
+    </g>
+  </g>
+
+  <!-- LOGO TOP RIGHT: Simplilearn SkillUp -->
+  <g transform="translate(740, 95)">
+    <!-- Simplilearn logo -->
+    <text x="0" y="26" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#f59e0b">simpli<tspan fill="#0284c7">learn</tspan></text>
+    <!-- Divider -->
+    <line x1="220" y1="-2" x2="220" y2="34" stroke="#d1d5db" stroke-width="2" />
+    <!-- SkillUp logo -->
+    <text x="235" y="26" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#0284c7">Skill<tspan fill="#f97316">UP</tspan></text>
+    <!-- Up Arrow -->
+    <path d="M 336,6 L 344,0 L 352,6 L 347,6 L 347,16 L 341,16 L 341,6 Z" fill="#f97316" />
+  </g>
+
+  <!-- MAIN DECLARATION HEADER -->
+  <text x="600" y="260" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="600" fill="#1e3a8a" letter-spacing="4">DECLARATION OF</text>
+  <text x="600" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#1e3a8a" letter-spacing="6">COMPLETION</text>
+
+  <!-- RECIPIENT NAME -->
+  <text x="600" y="440" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="46" font-weight="bold" fill="#111827">AJVAD K</text>
+
+  <!-- COURSE DESCRIPTION -->
+  <text x="600" y="505" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b5563">has successfully completed the online course</text>
+  <text x="600" y="555" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#111827">Business Analytics with Excel</text>
+
+  <!-- APPRECIATION SUBTITLE -->
+  <text x="600" y="635" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4b5563" font-style="italic">
+    This professional has demonstrated initiative and a commitment to
+  </text>
+  <text x="600" y="660" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4b5563" font-style="italic">
+    deepening their skills and advancing their career. Well done!
+  </text>
+
+  <!-- BOTTOM FOOTER DETAILS -->
+  <!-- Left Side: Date & Code -->
+  <g transform="translate(80, 720)">
+    <text x="0" y="0" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2937">22nd July 2026</text>
+    <text x="0" y="30" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#374151">
+      Certificate code : <tspan font-weight="bold" font-family="monospace">10500710</tspan>
+    </text>
+  </g>
+
+  <!-- Right Side: Signature & CEO Name -->
+  <g transform="translate(940, 680)">
+    <!-- Signature Graphic Line -->
+    <path d="M 20,40 Q 40,10 50,30 T 70,10 T 80,45 Q 90,60 100,20 Q 110,-5 120,45" fill="none" stroke="#1e40af" stroke-width="2.5" />
+    <line x1="0" y1="50" x2="200" y2="50" stroke="#1f2937" stroke-width="1.5" />
+    <text x="100" y="72" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">Krishna Kumar</text>
+    <text x="100" y="94" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#6b7280">CEO, Simplilearn</text>
+  </g>
+
+  <!-- Disclaimer Footer -->
+  <text x="600" y="785" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">
+    This certificate is issued solely for the purpose of acknowledging completion of Microsoft Courses on the Simplilearn portal and is not an official Microsoft certification.
+  </text>
+</svg>
